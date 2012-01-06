@@ -1,1 +1,1 @@
-A cookbook.
+This is community generated cookbook. Please, feel free to share your recipes.
