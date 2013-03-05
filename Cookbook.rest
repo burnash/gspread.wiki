@@ -14,4 +14,14 @@ Had to share... this was just too easy.
     dataframe = pandas.DataFrame(sheet.get_all_records())
 
 
+And to add data to a spreadsheet from a dataframe...
+
+.. code-block:: python
+
+    for row in dataframe.iterrows():
+        sheet.append_row(row[1].tolist())
+
+
+Nice!
+
 
