@@ -28,4 +28,6 @@ But what if you just need an access token on your local machine? I've compiled a
   $ python get_oauth2_token.py
   ```
 
-1. You'll get your access token as an output. 
+1. Your default browser will open up a page with authentication prompt. Upon your successful sign up the page will redirect you to `http://localhost:8080` with a text "The authentication flow has completed."
+
+1. You get your access token as an output in a console. 
