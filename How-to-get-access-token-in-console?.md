@@ -6,5 +6,26 @@ But what if you just need an access token on your local machine? I've compiled a
 
 1. After the project has been registered go to _Services_ section and turn on _Drive API_ switch. This will enable you access to Spreadsheets and Documents.
 
-1. Navigate to _API Access_ section and hit _Create an OAuth 2.0 client ID_ button. Fill up your details in a form, select _Web Application_ radio button and set up URLs (click more options). Your Client ID settings should look as following:
+1. Navigate to _API Access_ section and hit _Create an OAuth 2.0 client ID_ button. Fill up your details in a form, select _Web Application_ radio button and set up all URLs to `http://localhost:8080` (click _more options_). Your Client ID settings should look as following:
 
+  ![Google API Console: Client ID](http://i.imgur.com/Xhkpb37.png)
+
+1. Get a Python script from gist: https://gist.github.com/burnash/6771295 and save it as `get_oauth2_token.py` somewhere on your local path.
+
+1. Open it with your editor.
+
+1. Replace `CLIENT_ID` and `CLIENT_SECRET` with your data from Google API Console (see red arrows on the screenshot).
+
+1. Install dependencies:
+
+  ```sh
+  $ pip install python-gflags oauth2client
+  ```
+
+1. Run the script:
+
+  ```sh
+  $ python get_oauth2_token.py
+  ```
+
+1. You'll get your access token as an output. 
