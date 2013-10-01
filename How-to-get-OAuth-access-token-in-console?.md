@@ -35,4 +35,17 @@ But what if you just need an access token on your local machine? I've compiled a
 
   ![Browser Window: Success status](http://i.imgur.com/2L1Pmjl.png)
 
-1. You get your access token as an output in a console. 
+1. You get your access token as an output in a console:
+
+  ```
+  Your browser has been opened to visit:
+
+    https://accounts.google.com/o/oauth2/auth?scope=https%3A%2F%2Fspreadsheets.google.com%2Ffeeds+https%3A%2F%2Fdocs.google.com%2Ffeeds&redirect_uri=http%3A%2F%2Flocalhost%3A8080%2F&response_type=code&client_id=1.apps.googleusercontent.com&access_type=offline
+
+  If your browser is on a different machine then exit and re-run this application with the command-line parameter
+
+  --noauth_local_webserver
+
+  Authentication successful.
+  access_token: ma29.AHES6ZTtHMjvGinGzdXXte4XPGSRsVuLpNPTzWB_lZpY7MJjHehAyA
+  ```
