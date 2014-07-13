@@ -24,4 +24,11 @@ And to add data to a spreadsheet from a dataframe...
 
 Nice!
 
+A minimal IPython Notebook that handles OAuth2
+==============================================
+You won't need to store your username or password in this IPython notebook.  The first time you run it, it will take you through the authorization process automatically and cache your credentials.
+
+https://gist.github.com/egradman/3b8140930aef97f9b0e4
+
+See the sample.pdf for what it looks like.
 
