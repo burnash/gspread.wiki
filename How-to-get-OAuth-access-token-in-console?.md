@@ -22,6 +22,8 @@ But what if you just need an access token on your local machine? I've compiled a
   $ pip install python-gflags oauth2client
   ```
 
+>May require to downgrade to `pip install oauth2client==1.4.12` to avoid `import run` module error from oauth2client package.
+
 1. Run the script:
 
   ```sh
