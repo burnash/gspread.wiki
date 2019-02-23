@@ -1,1 +1,1 @@
-<script>alert('kek');</script>
+юра пидор _3903_
