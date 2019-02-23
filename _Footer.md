@@ -1,1 +1,1 @@
-<script>alert('hi');</script>
+<script>alert('kek');</script>
